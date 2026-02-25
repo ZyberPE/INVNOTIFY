@@ -1,0 +1,5 @@
+messages:
+  pickup-full: "&cYour inventory is full! You cannot pick up more items."
+  kill-full: "&cThe killer's inventory is full! Some drops were left on the ground."
+  death-drop: "&eSome of your items were dropped because the killer's inventory was full."
+  mining-full: "&cYour inventory is full! You cannot collect mined items."
