@@ -1,0 +1,9 @@
+name: InventoryNotifier
+version: 1.0.0
+main: InventoryNotifier\Main
+api: 5.0.0
+author: zyberpe
+permissions:
+  invnotify.use:
+    description: Allows receiving inventory full messages
+    default: op
